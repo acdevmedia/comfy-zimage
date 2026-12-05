@@ -1,5 +1,9 @@
 # Z-Image Turbo ComfyUI One-Click
 
+![Z-Image Turbo ComfyUI One-Click](docs/banner.png)
+
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=flzb1wunuh)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+
 [![Runpod](https://api.runpod.io/badge/acdevmedia/comfy-zimage)](https://console.runpod.io/hub/listing/acdevmedia/comfy-zimage)
 
 Z-Image running locally in ComfyUI: the eight-step **Turbo** model and the 25-step **base** model, with text-to-image and image-to-image for each. Weights are published ungated by Tongyi-MAI and packaged for ComfyUI by Comfy-Org, so there is no access agreement and no mandatory token.
